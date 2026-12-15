@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+.venv-*/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Cache alat bantu
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Hasil coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# Editor
+.vscode/
