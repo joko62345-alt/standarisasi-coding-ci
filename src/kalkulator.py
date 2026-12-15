@@ -1,5 +1,11 @@
 """Modul kalkulator sederhana untuk praktikum Standarisasi Coding."""
 
+import os
+
+
+def fungsi_berantakan( a,b ):
+    tidak_dipakai=1
+    return a+b
 
 def tambah(a: float, b: float) -> float:
     """Mengembalikan hasil penjumlahan a + b."""
